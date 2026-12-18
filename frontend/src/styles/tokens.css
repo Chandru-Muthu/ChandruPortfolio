@@ -1,0 +1,38 @@
+:root {
+  /* Core Palette (~85% obsidian dark, ~15% refined emerald accents) */
+  --bg-primary: #050805;
+  --bg-secondary: #0b120d;
+  --bg-card: rgba(11, 18, 13, 0.85);
+  --bg-card-solid: #0b120d;
+  --bg-card-hover: #0f1912;
+
+  --accent: #64d982;
+  --accent-soft: #9effa8;
+  --accent-dim: rgba(100, 217, 130, 0.12);
+  --accent-glow: rgba(100, 217, 130, 0.22);
+
+  --text-primary: #f5fff5;
+  --text-secondary: #91a392;
+  --text-muted: #6a7c6b;
+
+  --border-subtle: rgba(245, 255, 245, 0.08);
+  --border-accent: rgba(100, 217, 130, 0.26);
+
+  /* Typography */
+  --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+
+  /* Spacing & Layout */
+  --nav-height: 72px;
+  --container-max: 1200px;
+  --section-pad-y: clamp(44px, 5.5vw, 68px);
+  --gutter-x: clamp(20px, 6vw, 72px);
+
+  /* Radii & Shadows */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --shadow-card: 0 20px 50px rgba(0, 0, 0, 0.45);
+  --shadow-glow: 0 0 48px rgba(100, 217, 130, 0.08);
+}
